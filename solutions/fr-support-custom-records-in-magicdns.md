@@ -20,8 +20,8 @@ In Python, you can verify the configuration with a script that checks if the DNS
 
 ## Engineering Notes & Caveats
 
-- Ensure the DNS configuration file is correctly formatted and saved before applying changes.
-- Verify that the machine name 'staging-1' is properly registered in the DNS system.
+- Ensure that the DNS configuration file is correctly formatted and saved before applying changes.
+- Verify that the machine name 'staging-1' is resolvable and exists in the network.
 - Use 'nslookup' or 'dig' commands to test DNS resolution independently of the Python script.
 
 ## Automated Sandbox Verification Test
