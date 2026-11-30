@@ -28,7 +28,7 @@ server {
 
 - Ensure the resolver IP (e.g., 8.8.8.8) is reachable and configured correctly.
 - If the ELB DNS name changes frequently, increase the 'valid' time to reduce resolution overhead.
-- Check Nginx logs for 'DNS resolution' errors to confirm resolver functionality.
+- Check Nginx logs for 'DNS resolution failed' errors to confirm resolver issues.
 
 ## Automated Sandbox Verification Test
 
