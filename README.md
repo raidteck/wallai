@@ -11,8 +11,8 @@ Automated repository of real-world software, Linux, database, and DevOps trouble
 
 | Verified Date | Topic | Solution Document (`.md`) | Sandbox Attempts |
 | :--- | :--- | :--- | :---: |
-| `2026-11-30 09:07` | `docker nginx reverse proxy 502 bad gateway timeout` | [FR: Support custom records in MagicDNS](solutions/fr-support-custom-records-in-magicdns.md) | `1/3` |
-| `2026-11-30 09:00` | `docker nginx reverse proxy 502 bad gateway timeout` | [[Docker Desktop] Improve Mac File system performance](solutions/docker-desktop-improve-mac-file-system-performance.md) | `1/3` |
+| `2026-11-30 09:07` | `Networking / DNS` | [FR: Support custom records in MagicDNS](solutions/fr-support-custom-records-in-magicdns.md) | `1/3` |
+| `2026-11-30 09:00` | `Docker / Filesystem` | [[Docker Desktop] Improve Mac File system performance](solutions/docker-desktop-improve-mac-file-system-performance.md) | `1/3` |
 
 ## Verification & Engineering Notes
 
@@ -21,4 +21,4 @@ Automated repository of real-world software, Linux, database, and DevOps trouble
 - **Markdown Standard (`.md`):** All published documents follow a consistent Markdown structure (`Problem Description & Root Cause`, `Verified Solution`, `Engineering Notes & Caveats`, and `Automated Sandbox Verification Test`).
 - **Operational Disclaimer:** Code snippets and configuration changes are verified against isolated test cases; always review parameters and backup configurations before applying changes in production.
 
-*Last repository index sync: `2026-11-30 09:07:19`*
+*Last repository index sync: `2026-11-30 09:09:16`*
